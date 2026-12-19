@@ -1,0 +1,11 @@
+{
+  "name": "parkantwort",
+  "version": "1.0.0",
+  "description": "German private parking charges: free check of fair parken, ParkDepot & co. demands, reply letter.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "parkantwort": {
+      "httpUrl": "https://parkantwort.com/mcp?src=gemini"
+    }
+  }
+}

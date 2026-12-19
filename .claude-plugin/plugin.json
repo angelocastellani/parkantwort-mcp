@@ -1,0 +1,19 @@
+{
+  "name": "parkantwort",
+  "version": "1.0.0",
+  "description": "German private parking charges: free check of fair parken, ParkDepot & co. demands, reply letter.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@parkantwort.com"
+  },
+  "homepage": "https://parkantwort.com/agents",
+  "privacyPolicyUrl": "https://parkantwort.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/parkantwort-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "parkantwort",
+    "german-parking-charge-reply"
+  ]
+}
